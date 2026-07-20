@@ -28,6 +28,13 @@ card-shuffle-app/
 
 You'll need Node.js 18+ installed.
 
+### 0. Clone the repo
+
+```bash
+git clone https://github.com/Mosima/card-shuffle-app.git
+cd card-shuffle-app
+```
+
 ### 1. Backend
 
 ```bash
